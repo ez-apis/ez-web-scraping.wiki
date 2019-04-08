@@ -1,3 +1,9 @@
+- Tutorials:
+    - [Installation](#1-Installation)
+    - [Scrape website without authentification](#2-Scrape-website-without-authentification)
+    - [Scrape website with authentification](#3-Scrape-website-with-authentification)
+    - [Things to know](#4-Things-to-know)
+
 ## 1. Installation
 - Go to github, and copy/paste (or download) [EzWebScraping.py](https://github.com/N3ROO/EzAPI/blob/master/EzWebScraping/EzWebScraping.py). Then, do the same thing for [requirements.txt](https://github.com/N3ROO/EzAPI/blob/master/EzWebScraping/requirements.txt).
 - Open a terminal in the folder where is located requirements.txt, and type:
