@@ -1,4 +1,4 @@
-# 0. EzWebScraping class functions
+## 0. EzWebScraping class functions
 
 - Public functions:
     - [Constructor](#11-constructor)
