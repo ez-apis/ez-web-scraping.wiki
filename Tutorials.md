@@ -1,5 +1,4 @@
-# 1. Tutorials
-## 1.1. Installation
+## 1. Installation
 - Go to github, and copy/paste (or download) [EzWebScraping.py](https://github.com/N3ROO/EzAPI/blob/master/EzWebScraping/EzWebScraping.py). Then, do the same thing for [requirements.txt](https://github.com/N3ROO/EzAPI/blob/master/EzWebScraping/requirements.txt).
 - Open a terminal in the folder where is located requirements.txt, and type:
 ```shell
@@ -10,7 +9,7 @@ pip install -r requirements.txt
 from EzWebScraping import EzWebScraping
 ```
 
-## 1.2. Scrape website without authentification
+## 2. Scrape website without authentification
 
 - Create an instance of EzWebScraping:
 ```python
@@ -27,7 +26,7 @@ ez_scraper.connect('https://github.com/)
 bs_scraper = BeautifulSoup(web.get_html_page(), "html.parser")
 ```
 
-## 1.3. Scrape website with authentification
+## 3. Scrape website with authentification
 
 Before doing anything, you will need to find specific information in your website. For this tutorial, we will use the https://github.com/. My browser display language is French, I'm sorry for that (not really important though).
 
@@ -70,7 +69,7 @@ ez_scraper.connect('http://github.com/session',
 bs_scraper = BeautifulSoup(web.get_html_page(), "html.parser")
 ```
 
-## 1.4. Things to know
+## 4. Things to know
 
 - After logging in, it is possible that you have been redirected. To know the current URL, you can use `ez_scraper.get_url()`,
 - If for some reason, it does not work, make sure to use a logger to troubleshoot your issue. Here is an example:
