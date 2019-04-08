@@ -6,7 +6,7 @@
 - [Things to know](#4-Things-to-know)
 
 ## 1. Installation
-- Go to github, and copy/paste (or download) [EzWebScraping.py](https://github.com/N3ROO/EzAPI/blob/master/EzWebScraping/EzWebScraping.py). Then, do the same thing for [requirements.txt](https://github.com/N3ROO/EzAPI/blob/master/EzWebScraping/requirements.txt).
+- Go to github, and copy/paste (or download) [EzWebScraping.py from the release page](https://github.com/ez-apis/ez-web-scraping/releases). Then, do the same thing for requirements.txt.
 - Open a terminal in the folder where is located requirements.txt, and type:
 ```shell
 pip install -r requirements.txt
@@ -39,11 +39,11 @@ Before doing anything, you will need to find specific information in your websit
 
 - First of all, find the login page. For github, we have https://github.com/login.
 
-![illustration](https://github.com/N3ROO/EzAPI/raw/master/EzWebScraping/images/login-screen.PNG)
+![illustration](https://github.com/ez-apis/ez-web-scraping/raw/master/git/login-screen.PNG)
 
 - Now, right click on the username field, and click on "inspect". It should open the developer window.
 
-![illustration](https://github.com/N3ROO/EzAPI/raw/master/EzWebScraping/images/inspect.PNG)
+![illustration](https://github.com/ez-apis/ez-web-scraping/raw/master/git/inspect.PNG)
 
 - Few things interest us in the `<form>` tag:
     - (1) The `action` attribute of `<form>`,
@@ -52,7 +52,7 @@ Before doing anything, you will need to find specific information in your websit
     - (4) The `name` attribute of the username input,
     - (5) The `name` attribute of the password input.
 
-![illustration](https://github.com/N3ROO/EzAPI/raw/master/EzWebScraping/images/interesting-things.PNG)
+![illustration](https://github.com/ez-apis/ez-web-scraping/raw/master/git/interesting-things.PNG)
 
 - With (4) and (5), we can create a `payload` variable (which is a dictionary):
 ```python
