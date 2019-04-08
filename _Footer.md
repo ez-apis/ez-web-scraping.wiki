@@ -1,1 +1,1 @@
-*Developer documentation. Updated for version 1.0. Last update : 08/04/19*
+*Updated for version 1.0. Last update : 08/04/19*
