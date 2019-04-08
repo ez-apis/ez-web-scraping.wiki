@@ -1,17 +1,17 @@
 # EzWebScraping class
 
 - Public functions:
-    - [Constructor](#211-constructor)
-    - [connect](#212-connect)
-    - [reset_session](#213-reset_session)
-    - [get_response](#214-get_response)
-    - [get_html_page](#215-get_html_page)
-    - [get_session](#216-get_session)
-    - [get_url](#217-get_url)
+    - [Constructor](#11-constructor)
+    - [connect](#12-connect)
+    - [reset_session](#13-reset_session)
+    - [get_response](#14-get_response)
+    - [get_html_page](#15-get_html_page)
+    - [get_session](#16-get_session)
+    - [get_url](#17-get_url)
 - Private functions:
-    - [__verify_website_session__](#221-verify_website_session)
-    - [__get_url_base__](#222-get_url_base)
-    - [__is_url_valid__](#223-is_url_valid)
+    - [__verify_website_session__](#21-verify_website_session)
+    - [__get_url_base__](#22-get_url_base)
+    - [__is_url_valid__](#23-is_url_valid)
 
 ## 1. Public functions
 
