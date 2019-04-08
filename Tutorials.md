@@ -1,4 +1,5 @@
-- Tutorials:
+## 0. Table of content
+
     - [Installation](#1-Installation)
     - [Scrape website without authentification](#2-Scrape-website-without-authentification)
     - [Scrape website with authentification](#3-Scrape-website-with-authentification)
